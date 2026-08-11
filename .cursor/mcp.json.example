@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "analytics-selfhosted-mcp": {
+      "url": "https://YOUR_WORKSPACE--analytics-mcp-ga-web.modal.run/mcp",
+      "headers": {
+        "x-api-key": "${env:ANALYTICS_MCP_API_KEY}"
+      }
+    }
+  }
+}
