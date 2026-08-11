@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets / credentials (never commit)
+.env
+.env.*
+!.env.example
+application_default_credentials.json
+client_secret_*.json
+*-credentials.json
+*.json.key
+service-account*.json
+sa-*.json
+
+# Local Cursor MCP config may contain live API keys
+.cursor/mcp.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp

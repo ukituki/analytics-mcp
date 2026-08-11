@@ -1,0 +1,11 @@
+[project]
+name = "analytics-selfhosted-mcp"
+version = "0.1.0"
+description = "Self-hosted Google Analytics MCP over Streamable HTTP on Modal (unofficial)."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/YOUR_GITHUB_USER/analytics-selfhosted-mcp"
+Upstream = "https://github.com/googleanalytics/google-analytics-mcp"
